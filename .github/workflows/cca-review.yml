@@ -34,7 +34,7 @@ jobs:
             - Security implications
             - Performance considerations
 
-            Please take @.ai/project-prd, @.ai/tech-stack and other applicable context documents into account.
+            Please take @.ai/prd.md, @.ai/techstack.md, @.ai/architecture.md and @.ai/api-plan.md into account as context documents.
 
             Provide detailed feedback using inline comments for specific issues.
 
