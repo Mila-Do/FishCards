@@ -11,7 +11,7 @@
     "grepInvert": null,
     "maxFailures": 0,
     "metadata": {
-      "actualWorkers": 1
+      "actualWorkers": 8
     },
     "preserveOutput": "always",
     "projects": [
@@ -20,7 +20,7 @@
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
-          "actualWorkers": 1
+          "actualWorkers": 8
         },
         "id": "chromium-auth",
         "name": "chromium-auth",
@@ -36,7 +36,7 @@
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
-          "actualWorkers": 1
+          "actualWorkers": 8
         },
         "id": "chromium-no-auth",
         "name": "chromium-no-auth",
@@ -81,6 +81,143 @@
   },
   "suites": [
     {
+      "title": "auth-flow.authenticated.spec.ts",
+      "file": "auth-flow.authenticated.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Authentication Flow - Authenticated",
+          "file": "auth-flow.authenticated.spec.ts",
+          "line": 11,
+          "column": 6,
+          "specs": [
+            {
+              "title": "should access dashboard when authenticated",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium-auth",
+                  "projectName": "chromium-auth",
+                  "results": [
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 8707,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-03-04T21:49:10.849Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "D:\\priv\\programowanie\\10xdev2\\programs\\mainProject\\test-results\\auth-flow.authenticated-Au-7857d-ashboard-when-authenticated-chromium-auth\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "df707db272c374fa009b-703b9c939e4ad32f819b",
+              "file": "auth-flow.authenticated.spec.ts",
+              "line": 17,
+              "column": 3
+            },
+            {
+              "title": "should navigate between authenticated pages",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium-auth",
+                  "projectName": "chromium-auth",
+                  "results": [
+                    {
+                      "workerIndex": 10,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 22038,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-03-04T21:49:10.869Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "D:\\priv\\programowanie\\10xdev2\\programs\\mainProject\\test-results\\auth-flow.authenticated-Au-9c6c0-between-authenticated-pages-chromium-auth\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "df707db272c374fa009b-f8e17302e6a84ea00cbf",
+              "file": "auth-flow.authenticated.spec.ts",
+              "line": 26,
+              "column": 3
+            },
+            {
+              "title": "should logout successfully",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium-auth",
+                  "projectName": "chromium-auth",
+                  "results": [
+                    {
+                      "workerIndex": 11,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 9496,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-03-04T21:49:10.849Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "D:\\priv\\programowanie\\10xdev2\\programs\\mainProject\\test-results\\auth-flow.authenticated-Au-04a42--should-logout-successfully-chromium-auth\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "df707db272c374fa009b-45843ff9423d425160dd",
+              "file": "auth-flow.authenticated.spec.ts",
+              "line": 50,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
       "title": "auth-flow.spec.ts",
       "file": "auth-flow.spec.ts",
       "column": 0,
@@ -113,23 +250,23 @@
                       "projectName": "chromium-no-auth",
                       "results": [
                         {
-                          "workerIndex": 10,
-                          "parallelIndex": 0,
+                          "workerIndex": 12,
+                          "parallelIndex": 3,
                           "status": "passed",
-                          "duration": 13729,
+                          "duration": 29208,
                           "errors": [],
                           "stdout": [
                             {
-                              "text": "🧪 Testing with email: test-e2e-1771360115238@example.com\n"
+                              "text": "🧪 Testing with email: test-e2e-1772660951370@example.com\n"
                             },
                             {
                               "text": "📬 Fetching messages from: https://mailtrap.io/api/accounts/2597399/inboxes/4348989/messages\n"
                             },
                             {
-                              "text": "📧 Found 1 messages in inbox\n"
+                              "text": "📧 Found 0 messages in inbox\n"
                             },
                             {
-                              "text": "🗑️ Cleared 1 messages from inbox\n"
+                              "text": "🗑️ Cleared 0 messages from inbox\n"
                             },
                             {
                               "text": "Registration message: Rejestracja pomyślna! Zostałeś automatycznie zalogowany. Przekierowywanie...\n"
@@ -141,10 +278,10 @@
                               "text": "📧 Waiting for verification email...\n"
                             },
                             {
-                              "text": "🔍 Waiting for verification email to test-e2e-1771360115238@example.com...\n"
+                              "text": "🔍 Waiting for verification email to test-e2e-1772660951370@example.com...\n"
                             },
                             {
-                              "text": "🔄 Attempt 1: Looking for email to test-e2e-1771360115238@example.com...\n"
+                              "text": "🔄 Attempt 1: Looking for email to test-e2e-1772660951370@example.com...\n"
                             },
                             {
                               "text": "📬 Fetching messages from: https://mailtrap.io/api/accounts/2597399/inboxes/4348989/messages\n"
@@ -156,7 +293,7 @@
                               "text": "⏳ No match found, waiting 2s before retry...\n"
                             },
                             {
-                              "text": "🔄 Attempt 2: Looking for email to test-e2e-1771360115238@example.com...\n"
+                              "text": "🔄 Attempt 2: Looking for email to test-e2e-1772660951370@example.com...\n"
                             },
                             {
                               "text": "📬 Fetching messages from: https://mailtrap.io/api/accounts/2597399/inboxes/4348989/messages\n"
@@ -165,13 +302,13 @@
                               "text": "📧 Found 1 messages in inbox\n"
                             },
                             {
-                              "text": "📨 Available emails: test-e2e-1771360115238@example.com (Confirm Your Signup)\n"
+                              "text": "📨 Available emails: test-e2e-1772660951370@example.com (Confirm Your Signup)\n"
                             },
                             {
-                              "text": "✅ Found matching email: Confirm Your Signup (ID: 5343788846)\n"
+                              "text": "✅ Found matching email: Confirm Your Signup (ID: 5368142855)\n"
                             },
                             {
-                              "text": "📩 Fetching message metadata from: https://mailtrap.io/api/accounts/2597399/inboxes/4348989/messages/5343788846\n"
+                              "text": "📩 Fetching message metadata from: https://mailtrap.io/api/accounts/2597399/inboxes/4348989/messages/5368142855\n"
                             },
                             {
                               "text": "📄 Fetching HTML body...\n"
@@ -189,10 +326,10 @@
                               "text": "✅ Got raw body: 579 characters\n"
                             },
                             {
-                              "text": "✅ Found email: \"Confirm Your Signup\" sent at 2026-02-17T20:28:38.000Z\n"
+                              "text": "✅ Found email: \"Confirm Your Signup\" sent at 2026-03-04T21:49:17.000Z\n"
                             },
                             {
-                              "text": "🔗 Extracted verification link: https://bdmhdsziwzezmepxvvus.supabase.co/auth/v1/verify?token=d01bf66cd0d3592285...\n"
+                              "text": "🔗 Extracted verification link: https://bdmhdsziwzezmepxvvus.supabase.co/auth/v1/verify?token=502905223e202aa5ab...\n"
                             },
                             {
                               "text": "🔗 Clicking verification link...\n"
@@ -206,7 +343,7 @@
                           ],
                           "stderr": [],
                           "retry": 0,
-                          "startTime": "2026-02-17T20:28:35.037Z",
+                          "startTime": "2026-03-04T21:49:10.867Z",
                           "annotations": [],
                           "attachments": [
                             {
@@ -224,6 +361,574 @@
                   "file": "auth-flow.spec.ts",
                   "line": 18,
                   "column": 5
+                },
+                {
+                  "title": "should handle login with invalid credentials",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium-no-auth",
+                      "projectName": "chromium-no-auth",
+                      "results": [
+                        {
+                          "workerIndex": 13,
+                          "parallelIndex": 4,
+                          "status": "passed",
+                          "duration": 7097,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-03-04T21:49:10.897Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "trace",
+                              "contentType": "application/zip",
+                              "path": "D:\\priv\\programowanie\\10xdev2\\programs\\mainProject\\test-results\\auth-flow-Authentication-F-f51a4-in-with-invalid-credentials-chromium-no-auth\\trace.zip"
+                            }
+                          ]
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "df6b40174562c70df515-cd0910ee1920ed59e3cf",
+                  "file": "auth-flow.spec.ts",
+                  "line": 134,
+                  "column": 5
+                },
+                {
+                  "title": "should handle registration with invalid data",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium-no-auth",
+                      "projectName": "chromium-no-auth",
+                      "results": [
+                        {
+                          "workerIndex": 14,
+                          "parallelIndex": 5,
+                          "status": "passed",
+                          "duration": 6744,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-03-04T21:49:10.897Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "trace",
+                              "contentType": "application/zip",
+                              "path": "D:\\priv\\programowanie\\10xdev2\\programs\\mainProject\\test-results\\auth-flow-Authentication-F-290bd-istration-with-invalid-data-chromium-no-auth\\trace.zip"
+                            }
+                          ]
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "df6b40174562c70df515-73bdcad9783943e7cd90",
+                  "file": "auth-flow.spec.ts",
+                  "line": 151,
+                  "column": 5
+                },
+                {
+                  "title": "should redirect authenticated users away from auth pages",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium-no-auth",
+                      "projectName": "chromium-no-auth",
+                      "results": [
+                        {
+                          "workerIndex": 15,
+                          "parallelIndex": 6,
+                          "status": "passed",
+                          "duration": 2110,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-03-04T21:49:10.911Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "trace",
+                              "contentType": "application/zip",
+                              "path": "D:\\priv\\programowanie\\10xdev2\\programs\\mainProject\\test-results\\auth-flow-Authentication-F-a3ccd--users-away-from-auth-pages-chromium-no-auth\\trace.zip"
+                            }
+                          ]
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "df6b40174562c70df515-7b65cc1a966f4efb6e4f",
+                  "file": "auth-flow.spec.ts",
+                  "line": 176,
+                  "column": 5
+                },
+                {
+                  "title": "should prevent access to protected pages when not authenticated",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium-no-auth",
+                      "projectName": "chromium-no-auth",
+                      "results": [
+                        {
+                          "workerIndex": 16,
+                          "parallelIndex": 7,
+                          "status": "passed",
+                          "duration": 7974,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-03-04T21:49:10.943Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "trace",
+                              "contentType": "application/zip",
+                              "path": "D:\\priv\\programowanie\\10xdev2\\programs\\mainProject\\test-results\\auth-flow-Authentication-F-19987-ages-when-not-authenticated-chromium-no-auth\\trace.zip"
+                            }
+                          ]
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "df6b40174562c70df515-0ced5d70683c7b427e75",
+                  "file": "auth-flow.spec.ts",
+                  "line": 190,
+                  "column": 5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "auth.setup.ts",
+      "file": "auth.setup.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Authentication Setup",
+          "file": "auth.setup.ts",
+          "line": 11,
+          "column": 6,
+          "specs": [
+            {
+              "title": "should authenticate test user successfully",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium-no-auth",
+                  "projectName": "chromium-no-auth",
+                  "results": [
+                    {
+                      "workerIndex": 15,
+                      "parallelIndex": 6,
+                      "status": "passed",
+                      "duration": 6157,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✅ Test user authenticated successfully: testuser01@gmail.com\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-03-04T21:49:13.459Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "D:\\priv\\programowanie\\10xdev2\\programs\\mainProject\\test-results\\auth.setup.ts-Authenticati-a3b6b-cate-test-user-successfully-chromium-no-auth\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "17e3fe6f4d9d8bd79c6b-92f5e8bcbeb8752e8e2a",
+              "file": "auth.setup.ts",
+              "line": 12,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "home.spec.ts",
+      "file": "home.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Home Page",
+          "file": "home.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "should display home page correctly",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium-no-auth",
+                  "projectName": "chromium-no-auth",
+                  "results": [
+                    {
+                      "workerIndex": 14,
+                      "parallelIndex": 5,
+                      "status": "passed",
+                      "duration": 1501,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-03-04T21:49:18.573Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "D:\\priv\\programowanie\\10xdev2\\programs\\mainProject\\test-results\\home-Home-Page-should-display-home-page-correctly-chromium-no-auth\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d318381359a9b96acb1e-8a4bee3c8134c15a6866",
+              "file": "home.spec.ts",
+              "line": 16,
+              "column": 3
+            },
+            {
+              "title": "should have working auth buttons",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium-no-auth",
+                  "projectName": "chromium-no-auth",
+                  "results": [
+                    {
+                      "workerIndex": 13,
+                      "parallelIndex": 4,
+                      "status": "passed",
+                      "duration": 1340,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-03-04T21:49:18.870Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "D:\\priv\\programowanie\\10xdev2\\programs\\mainProject\\test-results\\home-Home-Page-should-have-working-auth-buttons-chromium-no-auth\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d318381359a9b96acb1e-70809db5135f4c4910d7",
+              "file": "home.spec.ts",
+              "line": 27,
+              "column": 3
+            },
+            {
+              "title": "should handle responsive design",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium-no-auth",
+                  "projectName": "chromium-no-auth",
+                  "results": [
+                    {
+                      "workerIndex": 16,
+                      "parallelIndex": 7,
+                      "status": "passed",
+                      "duration": 1761,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-03-04T21:49:19.672Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "D:\\priv\\programowanie\\10xdev2\\programs\\mainProject\\test-results\\home-Home-Page-should-handle-responsive-design-chromium-no-auth\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d318381359a9b96acb1e-4aa0203022fc9253c60b",
+              "file": "home.spec.ts",
+              "line": 36,
+              "column": 3
+            },
+            {
+              "title": "should have accessible elements",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium-no-auth",
+                  "projectName": "chromium-no-auth",
+                  "results": [
+                    {
+                      "workerIndex": 15,
+                      "parallelIndex": 6,
+                      "status": "passed",
+                      "duration": 1341,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-03-04T21:49:20.044Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "D:\\priv\\programowanie\\10xdev2\\programs\\mainProject\\test-results\\home-Home-Page-should-have-accessible-elements-chromium-no-auth\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d318381359a9b96acb1e-5cae29a2504466101344",
+              "file": "home.spec.ts",
+              "line": 50,
+              "column": 3
+            },
+            {
+              "title": "should load without console errors",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium-no-auth",
+                  "projectName": "chromium-no-auth",
+                  "results": [
+                    {
+                      "workerIndex": 17,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 10410,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-03-04T21:49:22.671Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "D:\\priv\\programowanie\\10xdev2\\programs\\mainProject\\test-results\\home-Home-Page-should-load-without-console-errors-chromium-no-auth\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d318381359a9b96acb1e-806d1c73a24284fe4016",
+              "file": "home.spec.ts",
+              "line": 64,
+              "column": 3
+            },
+            {
+              "title": "should pass visual regression test",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium-no-auth",
+                  "projectName": "chromium-no-auth",
+                  "results": [
+                    {
+                      "workerIndex": 14,
+                      "parallelIndex": 5,
+                      "status": "passed",
+                      "duration": 12199,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-03-04T21:49:20.586Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "D:\\priv\\programowanie\\10xdev2\\programs\\mainProject\\test-results\\home-Home-Page-should-pass-visual-regression-test-chromium-no-auth\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "d318381359a9b96acb1e-a9f2dfb0f825aa876218",
+              "file": "home.spec.ts",
+              "line": 80,
+              "column": 3
+            }
+          ],
+          "suites": [
+            {
+              "title": "CTA Functionality",
+              "file": "home.spec.ts",
+              "line": 88,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "should navigate to registration when CTA clicked",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium-no-auth",
+                      "projectName": "chromium-no-auth",
+                      "results": [
+                        {
+                          "workerIndex": 13,
+                          "parallelIndex": 4,
+                          "status": "passed",
+                          "duration": 11825,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-03-04T21:49:20.924Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "trace",
+                              "contentType": "application/zip",
+                              "path": "D:\\priv\\programowanie\\10xdev2\\programs\\mainProject\\test-results\\home-Home-Page-CTA-Functio-8f0e3-gistration-when-CTA-clicked-chromium-no-auth\\trace.zip"
+                            }
+                          ]
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "d318381359a9b96acb1e-5c4e22caf7c2ea1a1f97",
+                  "file": "home.spec.ts",
+                  "line": 89,
+                  "column": 5
+                },
+                {
+                  "title": "should navigate to demo when demo button clicked",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium-no-auth",
+                      "projectName": "chromium-no-auth",
+                      "results": [
+                        {
+                          "workerIndex": 18,
+                          "parallelIndex": 2,
+                          "status": "passed",
+                          "duration": 1596,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-03-04T21:49:33.584Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "trace",
+                              "contentType": "application/zip",
+                              "path": "D:\\priv\\programowanie\\10xdev2\\programs\\mainProject\\test-results\\home-Home-Page-CTA-Functio-eeecc-mo-when-demo-button-clicked-chromium-no-auth\\trace.zip"
+                            }
+                          ]
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "d318381359a9b96acb1e-68444c664526f3d51baf",
+                  "file": "home.spec.ts",
+                  "line": 98,
+                  "column": 5
                 }
               ]
             }
@@ -234,9 +939,9 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-02-17T20:28:31.931Z",
-    "duration": 17446.100999999995,
-    "expected": 1,
+    "startTime": "2026-03-04T21:49:07.034Z",
+    "duration": 33793.57800000004,
+    "expected": 17,
     "skipped": 0,
     "unexpected": 0,
     "flaky": 0
